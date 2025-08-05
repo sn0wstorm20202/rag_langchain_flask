@@ -1,0 +1,4 @@
+OPENAI_API_KEY=your_openai_api_key_here
+CHROMA_DB_PATH=./data/vector_store
+UPLOAD_DIR=./data/documents
+API_KEY=your_secure_api_key_for_authentication 
